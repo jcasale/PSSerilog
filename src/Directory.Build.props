@@ -4,7 +4,6 @@
     <Product>PowerShell Serilog Module</Product>
     <Description>A PowerShell module for logging based on the Serilog library.</Description>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
-    <GenerateDocumentationFile>true</GenerateDocumentationFile>
   </PropertyGroup>
 
   <ItemGroup>
