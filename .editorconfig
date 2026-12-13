@@ -105,9 +105,6 @@ dotnet_diagnostic.IDE0046.severity = none # Use conditional expression for retur
 dotnet_diagnostic.IDE0058.severity = none # Remove unnecessary expression value.
 
 dotnet_diagnostic.CA1515.severity = none # Consider making public types internal.
-dotnet_diagnostic.CS1573.severity = none # Parameter 'parameter' has no matching param tag in the XML comment for 'parameter' (but other parameters do).
-dotnet_diagnostic.CS1591.severity = none # Missing XML comment for publicly visible type or member 'Type_or_Member'.
-dotnet_diagnostic.CS1712.severity = none # Type parameter 'type parameter' has no matching typeparam tag in the XML comment on 'type' (but other type parameters do).
 dotnet_diagnostic.CA1822.severity = none # Mark members as static.
 dotnet_diagnostic.CA1848.severity = none # Use the LoggerMessage delegates.
 dotnet_diagnostic.CA1873.severity = none # Evaluation of this argument may be expensive and unnecessary if logging is disabled.
@@ -117,6 +114,7 @@ dotnet_diagnostic.MA0003.severity = none # Add parameter name to improve readabi
 dotnet_diagnostic.MA0007.severity = none # Add a comma after the last value.
 dotnet_diagnostic.MA0051.severity = none # Method is too long.
 
+dotnet_diagnostic.SA0001.severity = none # XML comment analysis disabled.
 dotnet_diagnostic.SA1101.severity = none # Prefix local calls with this.
 dotnet_diagnostic.SA1118.severity = none # Parameter must not span multiple lines.
 dotnet_diagnostic.SA1309.severity = none # Field names must not begin with underscore.
