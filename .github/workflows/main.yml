@@ -34,8 +34,7 @@ jobs:
         id: version
         run: |
           Set-StrictMode -Version Latest
-          cd .\src
-          $path = '.\PSSerilog\PSSerilog.csproj'
+          $path = '.\src\PSSerilog\PSSerilog.csproj'
           dotnet build $path -tl:off -p:MinVerVerbosity=detailed
 
           $properties = dotnet msbuild $path -target:CustomizeVersion -getProperty:MinVerVersion,ProductVersion,ModuleVersion |
@@ -64,9 +63,7 @@ jobs:
           ) |Tee-Object -FilePath $env:GITHUB_OUTPUT -Append
 
       - name: Run tests
-        run: |
-          cd .\src
-          dotnet.exe test --project .\Tests\Tests.csproj --configuration Release --output Detailed
+        run: dotnet.exe test --solution .\PSSerilog.slnx --configuration Release --output Detailed
 
       - name: Publish project
         run: dotnet.exe publish .\src\PSSerilog\PSSerilog.csproj --configuration Release --output .\publish
@@ -76,7 +73,7 @@ jobs:
           wix.exe `
             build `
             -arch x64 `
-            -src src\Product.wxs `
+            -src Product.wxs `
             -d ProductSource="$(Resolve-Path .\publish)" `
             -d HelpSource="$(Resolve-Path .\docs-maml\PSSerilog)" `
             -d ProductVersion="${{ steps.version.outputs.productVersion }}" `

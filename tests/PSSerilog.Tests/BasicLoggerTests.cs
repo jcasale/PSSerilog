@@ -1,4 +1,4 @@
-namespace Tests;
+namespace PSSerilog.Tests;
 
 using System;
 using System.Collections.Concurrent;

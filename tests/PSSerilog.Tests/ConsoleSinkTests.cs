@@ -1,12 +1,10 @@
-namespace Tests;
+namespace PSSerilog.Tests;
 
 using System;
 using System.Collections;
 using System.Globalization;
 using System.Management.Automation;
 using System.Management.Automation.Runspaces;
-
-using PSSerilog;
 
 [TestClass]
 public class ConsoleSinkTests
