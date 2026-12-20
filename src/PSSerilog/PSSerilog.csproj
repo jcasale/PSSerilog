@@ -3,6 +3,8 @@
   <PropertyGroup>
     <TargetFramework>net462</TargetFramework>
     <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <AssemblyName>PSSerilog</AssemblyName>
+    <RootNamespace>PSSerilog</RootNamespace>
     <LangVersion>14.0</LangVersion>
     <AnalysisLevel>preview-all</AnalysisLevel>
   </PropertyGroup>

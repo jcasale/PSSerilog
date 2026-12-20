@@ -21,6 +21,4 @@ jobs:
           fetch-depth: 0
 
       - name: Run tests
-        run: |
-          cd .\src
-          dotnet.exe test --solution .\PSSerilog.slnx --configuration Release --output Detailed
+        run: dotnet.exe test --solution .\PSSerilog.slnx --configuration Release --output Detailed

@@ -4,6 +4,8 @@
     <TargetFramework>net462</TargetFramework>
     <RuntimeIdentifier>win-x64</RuntimeIdentifier>
     <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>PSSerilog.Tests</AssemblyName>
+    <RootNamespace>PSSerilog.Tests</RootNamespace>
     <LangVersion>14.0</LangVersion>
     <AnalysisLevel>preview-all</AnalysisLevel>
     <MSTestAnalysisMode>all</MSTestAnalysisMode>
@@ -15,7 +17,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\PSSerilog\PSSerilog.csproj" />
+    <ProjectReference Include="..\..\src\PSSerilog\PSSerilog.csproj" />
   </ItemGroup>
 
 </Project>
